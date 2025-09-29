@@ -1,0 +1,1 @@
+Este Readme es la guía de como usar la aplicación
